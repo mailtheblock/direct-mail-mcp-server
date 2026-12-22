@@ -59,6 +59,10 @@ No. You sign in to Mail the Block and approve the assistant. You can disconnect 
 
 Mail the Block designs, prints and mails postcards for home service contractors, starting with the neighbors around every job you finish. It also handles Every Door Direct Mail, targeted mailing lists, new mover mailings, handwritten cards and call tracking.
 
+**Mail the Block**<br>
+55 Whiting Street, Suite 3B
+Plainville, CT 06062
+(860) 652-5274
+
 - Website: https://mailtheblock.com
 - MCP server: https://mailtheblock.com/mcp-server/
-- Phone: (860) 652-5274
